@@ -63,14 +63,71 @@
         </button>
       </div>
 
-      <div class="mobile-menu" data-menu>
+      <!------   mobail menu------>
+
+      <div class="mobile-menu is-open" data-menu>
         <div class="container mobile-menu-container">
-          <button class="mobile-menu-close" data-menu-close>Close</button>
-          <nav class="mobile-menu-nav">Navigation</nav>
-          <address>Address</address>
-          <ul>
-            <li></li>
-          </ul>
+          <button class="mobile-close-menu" data-menu-close>
+            <svg class="modal-close-icon" width="8" height="8">
+              <use href="./images/icons.svg#icon-close"></use>
+            </svg>
+          </button>
+          <nav class="mobile-menu-nav">
+            <ul class="mob-nav-list">
+              <li class="mob-nav-item">
+                <a class="mob-nav-link current" href="#">Studio</a>
+              </li>
+              <li class="mob-nav-item">
+                <a href="#" class="mob-nav-link">Portfolio</a>
+              </li>
+              <li class="mob-nav-item">
+                <a href="#" class="mob-nav-link">Contacts</a>
+              </li>
+            </ul>
+          </nav>
+          <address class="mob-menu-contacts">
+            <ul class="mob-contacts-list">
+              <li class="mob-contacts-item">
+                <a href="#" class="mob-contacts-link current"
+                  >+11 (000) 111-11-11</a
+                >
+              </li>
+              <li class="mob-contacts-item">
+                <a href="#" class="mob-contacts-link">info@devstudio.com</a>
+              </li>
+            </ul>
+
+            <ul class="socials-list-mobile">
+              <li class="socials-item-mobile">
+                <a href="" class="soc-mobile-linc">
+                  <svg class="icon-soc-mobile" width="16" height="16">
+                    <use href="./images/icons.svg#icon-instagram"></use>
+                  </svg>
+                </a>
+              </li>
+              <li class="socials-item-mobile">
+                <a href="" class="soc-mobile-linc">
+                  <svg class="icon-soc-mobile" width="16" height="16">
+                    <use href="./images/icons.svg#icon-twitter"></use>
+                  </svg>
+                </a>
+              </li>
+              <li class="socials-item-mobile">
+                <a href="" class="soc-mobile-linc">
+                  <svg class="icon-soc-mobile" width="16" height="16">
+                    <use href="./images/icons.svg#icon-facebook"></use>
+                  </svg>
+                </a>
+              </li>
+              <li class="socials-item-mobile">
+                <a href="" class="soc-mobile-linc">
+                  <svg class="icon-soc-mobile" width="16" height="16">
+                    <use href="./images/icons.svg#icon-linkedin"></use>
+                  </svg>
+                </a>
+              </li>
+            </ul>
+          </address>
         </div>
       </div>
     </header>
@@ -150,7 +207,15 @@
           <h2 class="team-title">Our Team</h2>
           <ul class="team-list">
             <li class="item-team">
-              <img src="./images/team-1.jpg" alt="Mark Guerrero" width="264" />
+              <img
+                srcset="
+                  ./images/team/team-1-min.jpg    1x,
+                  ./images/team/team-1@2x-min.jpg 2x
+                "
+                src="./images/team/team-1-min.jpg"
+                alt="Mark Guerrero"
+                width="264"
+              />
               <div class="team-info">
                 <h3 class="gang-title">Mark Guerrero</h3>
                 <p class="item-text-team">Product Desig</p>
@@ -191,7 +256,15 @@
             </li>
 
             <li class="item-team">
-              <img src="./images/team-2.jpg" alt="Tom Ford" width="264" />
+              <img
+                srcset="
+                  ./images/team/team-2-min.jpg    1x,
+                  ./images/team/team-2@2x-min.jpg 2x
+                "
+                src="./images/team/team-2-min.jpg"
+                alt="Tom Ford"
+                width="264"
+              />
               <div class="team-info">
                 <h3 class="gang-title">Tom Ford</h3>
                 <p class="item-text-team">Frontend Developer</p>
@@ -233,7 +306,15 @@
             </li>
 
             <li class="item-team">
-              <img src="./images/team-3.jpg" alt="Camila Garcia" width="264" />
+              <img
+                srcset="
+                  ./images/team/team-3-min.jpg    1x,
+                  ./images/team/team-3@2x-min.jpg 2x
+                "
+                src="./images/team/team-3-min.jpg"
+                alt="Camila Garcia"
+                width="264"
+              />
               <div class="team-info">
                 <h3 class="gang-title">Camila Garcia</h3>
                 <p class="item-text-team">Marketing</p>
@@ -275,7 +356,15 @@
             </li>
 
             <li class="item-team">
-              <img src="./images/team-4.jpg" alt="Daniel Wilson" width="264" />
+              <img
+                srcset="
+                  ./images/team/team-4-min.jpg    1x,
+                  ./images/team/team-4@2x-min.jpg 2x
+                "
+                src="./images/team/team-4-min.jpg"
+                alt="Daniel Wilson"
+                width="264"
+              />
               <div class="team-info">
                 <h3 class="gang-title">Daniel Wilson</h3>
                 <p class="item-text-team">UI Designer</p>
@@ -327,7 +416,11 @@
             <li class="portfolio-item">
               <div class="image-wrapper">
                 <img
-                  src="./images/potfolio-1.jpg"
+                  srcset="
+                    ./images/portfolio/portfolio-1-min.jpg    1x,
+                    ./images/portfolio/portfolio-1@2x-min.jpg 2x
+                  "
+                  src="./images/portfolio/portfolio-1-min.jpg"
                   alt="Banking App"
                   width="360"
                 />
@@ -348,7 +441,11 @@
             <li class="portfolio-item">
               <div class="image-wrapper">
                 <img
-                  src="./images/portfolio-2.jpg"
+                  srcset="
+                    ./images/portfolio/portfolio-2-min.jpg    1x,
+                    ./images/portfolio/portfolio-2@2x-min.jpg 2x
+                  "
+                  src="./images/portfolio/portfolio-2-min.jpg"
                   alt="Cashless Payment"
                   width="360"
                 />
@@ -368,7 +465,11 @@
             <li class="portfolio-item">
               <div class="image-wrapper">
                 <img
-                  src="./images/portfolio3.jpg"
+                  srcset="
+                    ./images/portfolio/portfolio-3-min.jpg    1x,
+                    ./images/portfolio/portfolio-3@2x-min.jpg 2x
+                  "
+                  src="./images/portfolio/portfolio-3-min.jpg"
                   alt="Meditation App"
                   width="360"
                 />
@@ -387,7 +488,11 @@
             <li class="portfolio-item">
               <div class="image-wrapper">
                 <img
-                  src="./images/portfolio-4.jpg"
+                  srcset="
+                    ./images/portfolio/portfolio-4-min.jpg    1x,
+                    ./images/portfolio/portfolio-4@2x-min.jpg 2x
+                  "
+                  src="./images/portfolio/portfolio-4-min.jpg"
                   alt="Taxi Service"
                   width="360"
                 />
@@ -406,7 +511,11 @@
             <li class="portfolio-item">
               <div class="image-wrapper">
                 <img
-                  src="./images/portfolio-5.jpg"
+                  srcset="
+                    ./images/portfolio/portfolio-5-min.jpg    1x,
+                    ./images/portfolio/portfolio-5@2x-min.jpg 2x
+                  "
+                  src="./images/portfolio/portfolio-5-min.jpg"
                   alt="Screen Illustrations"
                   width="360"
                 />
@@ -425,7 +534,11 @@
             <li class="portfolio-item">
               <div class="image-wrapper">
                 <img
-                  src="./images/portfolio-6.jpg"
+                  srcset="
+                    ./images/portfolio/portfolio-6-min.jpg    1x,
+                    ./images/portfolio/portfolio-6@2x-min.jpg 2x
+                  "
+                  src="./images/portfolio/portfolio-6-min.jpg"
                   alt="Online Courses"
                   width="360"
                 />
@@ -460,32 +573,32 @@
         </div>
         <div class="footer-socials-wrap">
           <p class="footer-social-title">Social media</p>
-          <ul class="socials-list">
+          <ul class="list-socials">
             <li class="socials-item">
-              <a href="" class="socials-list-link">
+              <a href="" class="list-socials-link">
                 <svg class="socials-icon" width="24" height="24">
-                  <use href="./images/icons.svg#instagram-icon"></use>
+                  <use href="./images/icons.svg#icon-instagram"></use>
                 </svg>
               </a>
             </li>
             <li class="socials-item">
-              <a href="" class="socials-list-link">
+              <a href="" class="list-socials-link">
                 <svg class="socials-icon" width="24" height="24">
-                  <use href="./images/icons.svg#twitter-icon"></use>
+                  <use href="./images/icons.svg#icon-twitter"></use>
                 </svg>
               </a>
             </li>
             <li class="socials-item">
-              <a href="" class="socials-list-link">
+              <a href="" class="list-socials-link">
                 <svg class="socials-icon" width="24" height="24">
-                  <use href="./images/icons.svg#facebook-icon"></use>
+                  <use href="./images/icons.svg#icon-facebook"></use>
                 </svg>
               </a>
             </li>
             <li class="socials-item">
-              <a href="" class="socials-list-link">
+              <a href="" class="list-socials-link">
                 <svg class="socials-icon" width="24" height="24">
-                  <use href="./images/icons.svg#linkedin-icon"></use>
+                  <use href="./images/icons.svg#icon-linkedin"></use>
                 </svg>
               </a>
             </li>
@@ -506,7 +619,7 @@
             <button type="submit" class="footer-subscribe-btn">
               Subscribe
               <svg class="subscribe-btn-icon" width="24" height="24">
-                <use href="./images/icons.svg#subscribe-icon"></use>
+                <use href="./images/icons.svg#icon-send"></use>
               </svg>
             </button>
           </form>
@@ -515,7 +628,7 @@
     </footer>
     <!--MODAL-WINDOW-->
 
-    <div class="backdrop is-hidden hidden" data-modal>
+    <div class="backdrop is-hidden" data-modal>
       <div class="modal">
         <button type="button" class="modal-close-btn" data-modal-close>
           <svg class="modal-close-icon" width="8" height="8">
@@ -602,8 +715,10 @@
                   <use href="./images/icons.svg#icon-check"></use>
                 </svg>
               </span>
-              I accept the terms and conditions of the
-              <a href="#" class="link-policy-window">Privacy Policy</a>
+              <span class="customers-checkbox-text">
+                I accept the terms and conditions of the
+                <a href="#" class="link-policy-window">Privacy Policy</a>
+              </span>
             </label>
           </div>
 
