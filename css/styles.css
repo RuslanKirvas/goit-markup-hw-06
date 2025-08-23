@@ -336,6 +336,7 @@ button {
 .mob-contacts-link {
   font-weight: 500;
   font-size: 20px;
+  font-style: normal;
   line-height: 1.2;
   letter-spacing: 0.02em;
   color: #434455;
@@ -388,23 +389,39 @@ button {
 }
 
 .section-title {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  text-align: center;
-  gap: 48px;
-  padding: 188px 0;
+  padding-top: 72px;
+  padding-bottom: 72px;
+  margin: 0 auto;
+
   background-color: #2e2f42;
   background-image: linear-gradient(
       rgba(46, 47, 66, 0.7),
       rgba(46, 47, 66, 0.7)
     ),
-    url("../images/people-office-1.jpg");
+    url("../images/bacfon/people-office\ 1-min.jpg");
   background-repeat: no-repeat;
   background-position: center;
   background-size: cover;
   max-width: 1440px;
   margin: 0 auto;
+}
+
+.container .title-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 48px;
+}
+
+@media (min-resolution: 192dpi), (min-resolution: 2dppx) {
+  .section-title {
+    background-image: linear-gradient(
+        rgba(46, 47, 66, 0.7),
+        rgba(46, 47, 66, 0.7)
+      ),
+      url("../images/bacfon/people-office\ 1@2x-min.jpg");
+  }
 }
 
 .main-title {
@@ -449,6 +466,20 @@ button {
 }
 
 @media screen and (min-width: 768px) {
+  .section-title {
+    padding: 112px 0;
+
+    background-color: #2e2f42;
+    background-image: linear-gradient(
+        rgba(46, 47, 66, 0.7),
+        rgba(46, 47, 66, 0.7)
+      ),
+      url("../images/bacfon/people-office\ 1-min.jpg");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+  }
+
   .main-title {
     line-height: 1.07;
     margin: 0 auto 36px;
@@ -457,6 +488,21 @@ button {
 }
 
 @media screen and (min-width: 1158px) {
+  .section-title {
+    padding: 188px 0;
+    background-color: #2e2f42;
+    background-image: linear-gradient(
+        rgba(46, 47, 66, 0.7),
+        rgba(46, 47, 66, 0.7)
+      ),
+      url("../images/bacfon/people-office\ 1-min.jpg");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    max-width: 1440px;
+    margin: 0 auto;
+  }
+
   .main-title {
     line-height: 1.07;
     margin: 0 auto 48px;
@@ -466,7 +512,20 @@ button {
 /* features */
 
 .features {
-  padding: 120px 0;
+  padding: 96px 0;
+}
+
+.features-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 72px;
+}
+.features-item {
+  width: 100%;
+}
+
+.features-icon {
+  display: none;
 }
 
 .item-title {
@@ -480,7 +539,6 @@ button {
 }
 
 .item-text {
-  margin-bottom: 72px;
   font-size: 16px;
   font-weight: 500;
 
@@ -490,22 +548,35 @@ button {
 }
 
 @media screen and (min-width: 768px) {
-  .item-title {
-    text-align: left;
+  .features-list {
+    gap: 72px 24px;
   }
 
-  .features-list {
-    display: grid;
-    grid-template-columns: repeat(2, 1fr);
+  .features-item {
+    width: calc((100% - 24px) / 2);
+  }
 
-    gap: 24px;
+  .item-title {
+    text-align: left;
   }
 }
 
 @media screen and (min-width: 1158px) {
+  .features {
+    padding: 120px 0;
+  }
+
   .features-list {
-    display: flex;
     gap: 24px;
+    flex-wrap: nowrap;
+  }
+
+  .features-item {
+    width: calc((100% - 3 * 24px) / 4);
+  }
+
+  .features-icon {
+    display: block;
   }
 
   .item-title {
@@ -553,7 +624,7 @@ button {
 
 .team {
   background-color: #f4f4fd;
-  padding: 120px 0;
+  padding: 96px 0;
 }
 
 .team-title {
@@ -579,7 +650,6 @@ button {
   background-color: #fff;
   border-radius: 0 0 4px 4px;
 
-  padding: 0px 0px 32px 0px;
   box-shadow: 0 2px 1px 0 rgba(46, 47, 66, 0.08),
     0 1px 1px 0 rgba(46, 47, 66, 0.16), 0 1px 6px 0 rgba(46, 47, 66, 0.08);
 
@@ -664,6 +734,10 @@ button {
 }
 
 @media screen and (min-width: 1158px) {
+  .team {
+    padding: 120px 0;
+  }
+
   .team-list {
     display: flex;
     gap: 24px;
@@ -676,7 +750,7 @@ button {
 /* portfolio */
 
 .portfolio {
-  padding: 120px 0;
+  padding: 96px 0;
 }
 
 .portfolio-title {
@@ -737,6 +811,9 @@ button {
 }
 
 @media screen and (min-width: 1158px) {
+  .portfolio {
+    padding: 120px 0;
+  }
   .portfolio-list {
     column-gap: 24px;
     row-gap: 48px;
@@ -785,6 +862,7 @@ button {
 }
 
 .footer .logo-link {
+  font-family: "Raleway", sans-serif;
   display: flex;
   margin-bottom: 16px;
   justify-content: center;
@@ -797,6 +875,12 @@ button {
 }
 
 .footer-logo-accent {
+  font-family: "Raleway", sans-serif;
+  font-weight: 700;
+  font-size: 18px;
+  line-height: 1.17;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
   color: #f4f4fd;
 }
 .footer-text {
